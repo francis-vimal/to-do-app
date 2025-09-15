@@ -10,14 +10,18 @@
     "react-scripts": "^5.0.1"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "typescript": "3.3.3"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
+  "homepage": "https://todo-app.github.io/to-do-app",
   "browserslist": [
     ">0.2%",
     "not dead",

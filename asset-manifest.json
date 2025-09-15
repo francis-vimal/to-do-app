@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/to-do-app/static/js/main.e59f9cfe.js",
+    "index.html": "/to-do-app/index.html",
+    "main.e59f9cfe.js.map": "/to-do-app/static/js/main.e59f9cfe.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.e59f9cfe.js"
+  ]
+}
